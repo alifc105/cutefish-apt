@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CutefishOS Ubuntu/Debian APT Repository</title>
+  <style>
+    :root {
+      --mint-green: #87cf3e;
+      --mint-dark: #2c3531;
+      --mint-header: #1e2421;
+      --bg: #f5f7f6;
+      --card: #ffffff;
+      --border: #dce3df;
+      --text: #222926;
+      --muted: #5c6b64;
+      --link: #2f7d32;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: var(--mint-header);
+      color: #fff;
+      border-bottom: 4px solid var(--mint-green);
+      padding: 24px 20px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .header-top {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: center; gap: 12px;
+    }
+    h1 {
+      margin: 0; font-size: 1.5rem; font-weight: 600;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .dot {
+      width: 12px; height: 12px; border-radius: 50%;
+      background: var(--mint-green); display: inline-block;
+    }
+    .subtitle { margin: 6px 0 0; color: #b7c4be; font-size: 0.92rem; }
+    .meta-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+    .pill {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.16);
+      padding: 4px 10px; border-radius: 4px;
+      font-size: 0.82rem; font-family: monospace;
+    }
+    main { padding: 24px 20px 48px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 6px; padding: 18px 20px; margin-bottom: 22px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+    .card h2 {
+      margin: 0 0 10px; font-size: 1.05rem; color: var(--mint-dark);
+      border-bottom: 1px solid var(--border); padding-bottom: 8px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    pre {
+      background: #1b201e; color: #e6f0ec;
+      padding: 14px 16px; border-radius: 5px;
+      overflow-x: auto; font-size: 0.85rem; margin: 10px 0 0;
+    }
+    .copy-btn {
+      background: var(--mint-green); color: #111; border: none;
+      border-radius: 4px; padding: 4px 10px;
+      font-size: 0.78rem; font-weight: 600; cursor: pointer;
+    }
+    .copy-btn:hover { opacity: 0.9; }
+    .dir-links {
+      display: flex; gap: 12px; flex-wrap: wrap;
+      font-family: monospace; font-size: 0.88rem;
+    }
+    .dir-links a {
+      color: var(--link); text-decoration: none; padding: 4px 8px;
+      background: #eef5f0; border-radius: 4px; border: 1px solid #d2e4d6;
+    }
+    .dir-links a:hover { text-decoration: underline; }
+    .search-bar {
+      width: 100%; padding: 9px 12px; border: 1px solid var(--border);
+      border-radius: 4px; font-size: 0.92rem; margin-bottom: 12px;
+    }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th {
+      text-align: left; background: #eef2f0; color: var(--mint-dark);
+      padding: 9px 10px; border-bottom: 2px solid var(--border); font-weight: 600;
+    }
+    td { padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tr:hover td { background: #f8fbf9; }
+    .pkg-name a {
+      color: var(--link); font-weight: 600;
+      text-decoration: none; font-family: monospace;
+    }
+    .pkg-name a:hover { text-decoration: underline; }
+    .mono { font-family: monospace; }
+    .right { text-align: right; white-space: nowrap; }
+    .badge {
+      background: #e5ece8; color: #2c3531; padding: 2px 6px;
+      border-radius: 3px; font-family: monospace; font-size: 0.78rem;
+    }
+    .desc { color: var(--muted); }
+    footer {
+      text-align: center; color: var(--muted); font-size: 0.82rem;
+      padding: 16px; border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <div>
+          <h1><span class="dot"></span> CutefishOS APT Package Repository</h1>
+          <p class="subtitle">Index of /cutefish-apt &mdash; Unofficial compiled packages maintained by alifc105</p>
+        </div>
+        <div class="meta-pills">
+          <span class="pill">Suite: trixie</span>
+          <span class="pill">Component: main</span>
+          <span class="pill">Arch: amd64</span>
+          <span class="pill">25 packages (28.0 MiB)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>
+        <span>Quick APT Setup</span>
+        <button class="copy-btn" onclick="copySetup()">Copy Commands</button>
+      </h2>
+      <pre id="setup-cmd">curl -fsSL https://alifc105.github.io/cutefish-apt/cutefish-archive-keyring.gpg | sudo tee /usr/share/keyrings/cutefish-archive-keyring.gpg >/dev/null
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/cutefish-archive-keyring.gpg] https://alifc105.github.io/cutefish-apt trixie main" | sudo tee /etc/apt/sources.list.d/cutefish.list
+sudo apt update &amp;&amp; sudo apt install -y cutefish-desktop</pre>
+    </section>
+
+    <section class="card">
+      <h2><span>Repository Metadata &amp; Raw Files</span></h2>
+      <div class="dir-links">
+        <a href="dists/trixie/InRelease">dists/trixie/InRelease</a>
+        <a href="dists/trixie/Release">dists/trixie/Release</a>
+        <a href="dists/trixie/Release.gpg">dists/trixie/Release.gpg</a>
+        <a href="dists/trixie/main/binary-amd64/Packages">Packages</a>
+        <a href="dists/trixie/main/binary-amd64/Packages.gz">Packages.gz</a>
+        <a href="cutefish-archive-keyring.gpg">cutefish-archive-keyring.gpg</a>
+        <a href="cutefish-archive-keyring.asc">cutefish-archive-keyring.asc</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span>Package Index (25 packages)</span></h2>
+      <input type="text" id="filter" class="search-bar" placeholder="Filter packages by name or description (e.g., compositor, terminal, ghostty)..." onkeyup="filterTable()" />
+      <div class="table-wrap">
+        <table id="pkg-table">
+          <thead>
+            <tr>
+              <th>Package</th>
+              <th>Version</th>
+              <th>Arch</th>
+              <th class="right">Size</th>
+              <th>Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="pkg-name"><a href="pool/main/c/cutefish-calculator/cutefish-calculator_1.0-1_amd64.deb">cutefish-calculator</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">56.9 KiB</td><td class="desc">CutefishOS Calculator</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-calendar/cutefish-calendar_1.0-1_amd64.deb">cutefish-calendar</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">457.1 KiB</td><td class="desc">CutefishOS Calendar</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-clock/cutefish-clock_1.0-1_amd64.deb">cutefish-clock</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">304.2 KiB</td><td class="desc">CutefishOS Clock</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-compositor/cutefish-compositor_1.0-1_amd64.deb">cutefish-compositor</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">2.6 MiB</td><td class="desc">CutefishOS Wayland compositor and desktop shell</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-computer-use/cutefish-computer-use_1.0-1_amd64.deb">cutefish-computer-use</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">519.4 KiB</td><td class="desc">Cutefish desktop control for agent apps</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-core/cutefish-core_1.0-1_amd64.deb">cutefish-core</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">769.6 KiB</td><td class="desc">CutefishOS System Components</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-desktop/cutefish-desktop_1.0_all.deb">cutefish-desktop</a></td><td class="mono">1.0</td><td><span class="badge">all</span></td><td class="mono right">3.2 KiB</td><td class="desc">Cutefish desktop environment</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-disk-utility/cutefish-disk-utility_1.0-1_amd64.deb">cutefish-disk-utility</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">600.4 KiB</td><td class="desc">CutefishOS Disk Utility</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-dm/cutefish-dm_1.0-1_amd64.deb">cutefish-dm</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">137.8 KiB</td><td class="desc">CutefishOS display manager</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-filemanager/cutefish-filemanager_1.0-1_amd64.deb">cutefish-filemanager</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">962.2 KiB</td><td class="desc">CutefishOS File Manager</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-framework/cutefish-framework_1.0-1_amd64.deb">cutefish-framework</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">2.8 MiB</td><td class="desc">CutefishOS Framework</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-ghostty-vt/cutefish-ghostty-vt-dev_1.0.1-1_amd64.deb">cutefish-ghostty-vt-dev</a></td><td class="mono">1.0.1-1</td><td><span class="badge">amd64</span></td><td class="mono right">3.7 MiB</td><td class="desc">libghostty-vt as a static library for building cutefish-terminal</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-icon-theme/cutefish-icon-theme_1.0-1_all.deb">cutefish-icon-theme</a></td><td class="mono">1.0-1</td><td><span class="badge">all</span></td><td class="mono right">337.0 KiB</td><td class="desc">CutefishOS icon theme</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-plymouth-theme/cutefish-plymouth-theme_1.0-1_all.deb">cutefish-plymouth-theme</a></td><td class="mono">1.0-1</td><td><span class="badge">all</span></td><td class="mono right">12.7 KiB</td><td class="desc">Cutefish boot splash and boot menu themes</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-preview/cutefish-preview_1.0-1_amd64.deb">cutefish-preview</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">231.5 KiB</td><td class="desc">CutefishOS Preview</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-qt-plugins/cutefish-qt-plugins_1.0-1_amd64.deb">cutefish-qt-plugins</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">122.7 KiB</td><td class="desc">CutefishOS Qt Plugins</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-desktop/cutefish-release_1.0_all.deb">cutefish-release</a></td><td class="mono">1.0</td><td><span class="badge">all</span></td><td class="mono right">2.4 KiB</td><td class="desc">Cutefish release information</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-settings/cutefish-settings_1.0-1_amd64.deb">cutefish-settings</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">902.5 KiB</td><td class="desc">Cutefish Settings</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-system-monitor/cutefish-system-monitor_1.0-1_amd64.deb">cutefish-system-monitor</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">222.5 KiB</td><td class="desc">CutefishOS System Monitor</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-terminal/cutefish-terminal_1.0-1_amd64.deb">cutefish-terminal</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">1.1 MiB</td><td class="desc">CutefishOS Terminal</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-text-editor/cutefish-text-editor_1.0-1_amd64.deb">cutefish-text-editor</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">315.7 KiB</td><td class="desc">CutefishOS Text Editor</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-toolkit/cutefish-toolkit_1.0-1_amd64.deb">cutefish-toolkit</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">3.5 MiB</td><td class="desc">Cutefish UI toolkit</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-video-player/cutefish-video-player_1.0-1_amd64.deb">cutefish-video-player</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">360.7 KiB</td><td class="desc">CutefishOS Video Player</td></tr><tr><td class="pkg-name"><a href="pool/main/c/cutefish-wallpapers/cutefish-wallpapers_1.0-1_all.deb">cutefish-wallpapers</a></td><td class="mono">1.0-1</td><td><span class="badge">all</span></td><td class="mono right">8.0 MiB</td><td class="desc">CutefishOS Wallpapers</td></tr><tr><td class="pkg-name"><a href="pool/main/x/xdg-desktop-portal-cutefish/xdg-desktop-portal-cutefish_1.0-1_amd64.deb">xdg-desktop-portal-cutefish</a></td><td class="mono">1.0-1</td><td><span class="badge">amd64</span></td><td class="mono right">176.7 KiB</td><td class="desc">xdg-desktop-portal backend for Cutefish</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Generated automatically from <code>reprepro</code> metadata &bull; Last updated: 2026-12-12 00:20 UTC &bull; Hosted on GitHub Pages
+  </footer>
+
+  <script>
+    function copySetup() {
+      const text = document.getElementById('setup-cmd').innerText;
+      navigator.clipboard.writeText(text);
+      const btn = document.querySelector('.copy-btn');
+      btn.innerText = 'Copied!';
+      setTimeout(() => btn.innerText = 'Copy Commands', 1800);
+    }
+    function filterTable() {
+      const q = document.getElementById('filter').value.toLowerCase();
+      const rows = document.querySelectorAll('#pkg-table tbody tr');
+      rows.forEach(r => {
+        r.style.display = r.innerText.toLowerCase().includes(q) ? '' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
