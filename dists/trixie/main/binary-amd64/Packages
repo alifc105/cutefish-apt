@@ -1,0 +1,448 @@
+Package: cutefish-calculator
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 219
+Depends: cutefish-toolkit (>= 1.0), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13)
+Homepage: https://github.com/cutefishos/calculator
+Priority: optional
+Section: utils
+Filename: pool/main/c/cutefish-calculator/cutefish-calculator_1.0-1_amd64.deb
+Size: 58262
+SHA256: 990dd1ec8b87bcd772bd2214205df27834eeca68d77ec3cb07f0b75d33e4e102
+SHA1: 6292e5a60c25d52b1a202182910afe612ae16f2f
+MD5sum: 7cf0aad972681e66259189aafdaa9390
+Description: CutefishOS Calculator
+
+Package: cutefish-calendar
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 1504
+Depends: cutefish-toolkit (>= 1.0), libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libgcc-s1 (>= 3.3.1), libical3t64 (>= 3.0.0), libicu78 (>= 78.1-1~), libstdc++6 (>= 14)
+Homepage: https://github.com/cutefishos/calendar
+Priority: optional
+Section: utils
+Filename: pool/main/c/cutefish-calendar/cutefish-calendar_1.0-1_amd64.deb
+Size: 468110
+SHA256: 38db44ec5cc25e4781578587ee5a42676632376e62c23c29139da8f2f5937ed7
+SHA1: bed2e131c4a946a64a043eb591790ef99543d755
+MD5sum: 45601cc0d36339eb1bce77e1c6cff859
+Description: CutefishOS Calendar
+
+Package: cutefish-clock
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 1025
+Depends: cutefish-toolkit (>= 1.0), tzdata, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), libpipewire-0.3-0t64 (>= 0.3.1), libstdc++6 (>= 13)
+Homepage: https://github.com/cutefishos/clock
+Priority: optional
+Section: utils
+Filename: pool/main/c/cutefish-clock/cutefish-clock_1.0-1_amd64.deb
+Size: 311524
+SHA256: f8e9b14edea6570c43e5cebf10c752014f1f8a07e4379f6c50131a4e8c84274a
+SHA1: 995b281a6d943384c7ae59586d74d9d20043baa2
+MD5sum: 2b7c7aaa223b707b6377fb069e2623f6
+Description: CutefishOS Clock
+ World clock, alarms, stopwatch and timers. Alarms and timers ring from
+ cutefish-clock-alarms, a small service started with the session, while the
+ window is closed.
+
+Package: cutefish-compositor
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 8296
+Depends: cutefish-toolkit (>= 1.0), cutefish-framework (>= 1.0), libc6 (>= 2.43), libdrm2 (>= 2.4.119), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.2.1), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.3), libgles2, libharfbuzz0b (>= 1.2.6), libicu78 (>= 78.1-1~), libinput10 (>= 1.23.0), libpam0g (>= 0.99.7.1), libpipewire-0.3-0t64 (>= 0.3.6), libseat1 (>= 0.5.0), libstdc++6 (>= 14), libudev1 (>= 183), libwayland-client0 (>= 1.23), libwayland-server0 (>= 1.23.0), libxcb-composite0, libxcb-shape0, libxcb-sync1, libxcb-xfixes0, libxcb1 (>= 1.8), libxkbcommon0 (>= 1.0.0)
+Recommends: appmenu-gtk3-module, xwayland, pipewire-bin
+Homepage: https://github.com/cutefishos/cutefish-compositor
+Priority: optional
+Section: x11
+Filename: pool/main/c/cutefish-compositor/cutefish-compositor_1.0-1_amd64.deb
+Size: 2727776
+SHA256: 31cd93c033a4e901af90c14f1f9504ab44ea6db3d2f0440f4f7c54283388d457
+SHA1: ffce44ca3bdd853eedaf9401c48bcded1314a6c3
+MD5sum: 3af80938f2ac92be0fa490d97536b7d4
+Description: CutefishOS Wayland compositor and desktop shell
+ The Cutefish desktop's display server: DRM/KMS output, input, window
+ management, server-side decorations, animations and the lock screen, with
+ the menu bar, dock, launcher, notifications and screen capture built in.
+ X11 applications run through Xwayland when it is installed.
+
+Package: cutefish-computer-use
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 1451
+Depends: cutefish-compositor, libc6 (>= 2.39), libgcc-s1 (>= 4.2)
+Homepage: https://github.com/cutefishos/cutefish-computer-use
+Priority: optional
+Section: utils
+Filename: pool/main/c/cutefish-computer-use/cutefish-computer-use_1.0-1_amd64.deb
+Size: 531892
+SHA256: ffe020201b43d3f7fe4852e591b70f6fa99bd364d9a81dafb9f3556785c8141b
+SHA1: 712134189d57ac56018d6bfeb7172ffa4504ebf0
+MD5sum: 13aff2e8336b9230574aec86091a72e5
+Description: Cutefish desktop control for agent apps
+ An MCP server that lets agent apps see the Cutefish desktop and use its
+ pointer and keyboard once the user allows it. The compositor asks the user
+ for consent and can stop the agent at any time.
+
+Package: cutefish-core
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 2860
+Depends: accountsservice, acl, packagekit, polkitd, gsettings-desktop-schemas, cutefish-toolkit (>= 1.0), cutefish-framework (>= 1.0), libavcodec62 (>= 7:8.0.1), libavformat62 (>= 7:8.0.1), libavutil60 (>= 7:8.0.1), libc6 (>= 2.38), libfontconfig1 (>= 2.12.6), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.3), libicu78 (>= 78.1-1~), libpipewire-0.3-0t64 (>= 0.3.6), libstdc++6 (>= 14), libswscale9 (>= 7:8.0.1), libsystemd0 (>= 239), libva2 (>= 1.7.3), libwayland-client0 (>= 1.20.0)
+Recommends: va-driver-all | va-driver, systemd-coredump
+Homepage: https://github.com/cutefishos/cutefish-core
+Priority: optional
+Section: devel
+Filename: pool/main/c/cutefish-core/cutefish-core_1.0-1_amd64.deb
+Size: 788096
+SHA256: bb1b91d6bdca84a33448ff8a152cb5a1273bbbb08e585abc462190297fc3002a
+SHA1: 9bcd436b2c3d8a24ed86a1393cf24c517bfbff90
+MD5sum: eeb16075a316657cbd43cf899a2fa889
+Description: CutefishOS System Components
+
+Package: cutefish-desktop
+Version: 1.0
+Architecture: all
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 22
+Depends: cutefish-calculator, cutefish-calendar, cutefish-clock, cutefish-compositor, cutefish-core, cutefish-disk-utility, cutefish-dm, cutefish-filemanager, cutefish-framework, cutefish-icon-theme, cutefish-plymouth-theme, cutefish-preview, cutefish-qt-plugins, cutefish-release, cutefish-settings, cutefish-system-monitor, cutefish-terminal, cutefish-text-editor, cutefish-toolkit, cutefish-video-player, cutefish-wallpapers, sound-theme-freedesktop, xdg-desktop-portal-cutefish
+Recommends: cutefish-computer-use, fonts-inter, fonts-noto-cjk, fonts-noto-color-emoji, fonts-noto-core, fonts-noto-mono
+Homepage: https://github.com/cutefishos/packaging
+Priority: optional
+Section: metapackages
+Filename: pool/main/c/cutefish-desktop/cutefish-desktop_1.0_all.deb
+Size: 3326
+SHA256: b2d465445b0d393fa59cb58ac09e1a6a841f376c718e32e9a617a9234f8b956d
+SHA1: 6308e9a367de6fd8c3d3c93d6c397df356589604
+MD5sum: c6e8211fac1b3f66950ddd121b62b71f
+Description: Cutefish desktop environment
+ This metapackage installs the complete Cutefish desktop: the compositor and
+ shell, the display manager, the system components and the applications.
+ It also makes Firefox show its menus in the global menu bar by default.
+
+Package: cutefish-disk-utility
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 2357
+Depends: cutefish-toolkit (>= 1.0), btrfs-progs, dosfstools, e2fsprogs, exfatprogs, ntfs-3g, polkitd, udisks2, xfsprogs, libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 14)
+Homepage: https://github.com/cutefishos/disk-utility
+Priority: optional
+Section: utils
+Filename: pool/main/c/cutefish-disk-utility/cutefish-disk-utility_1.0-1_amd64.deb
+Size: 614814
+SHA256: 9826cd78801860bfca8a3e6af1091cd23c243e4a3a08982d2a70cb6a85d0136b
+SHA1: 92841874cd932f1908be7d39d93fea70bc4277c7
+MD5sum: 2e8d77d2b72187343db75fcaaa9ec4cd
+Description: CutefishOS Disk Utility
+ Lists the disks, volumes and disk images, and mounts, erases, partitions,
+ checks and repairs them. The disks come from UDisks2; each filesystem it
+ formats needs the tools of its own package, all of which this one pulls in.
+
+Package: cutefish-dm
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 471
+Depends: adduser, cutefish-compositor, cutefish-toolkit (>= 1.0), libc6 (>= 2.38), libgcc-s1 (>= 4.3), libpam0g (>= 0.99.7.1), libstdc++6 (>= 13)
+Homepage: https://github.com/cutefishos/cutefish-dm
+Priority: optional
+Section: x11
+Filename: pool/main/c/cutefish-dm/cutefish-dm_1.0-1_amd64.deb
+Size: 141056
+SHA256: 73a6adbe22502ce63df81841478263f0f0a572e5fb3bd97a1aa117c94632e264
+SHA1: 98b561a0e57c2e4daf1090caa91dc5fe9ac568c1
+MD5sum: 3e69553e875ade7c520a8947869d7f30
+Description: CutefishOS display manager
+ Runs the Cutefish login screen and the Wayland session a user logs in to,
+ Cutefish or any other desktop in wayland-sessions, and hands the display
+ between them without a black frame or the console in between.
+
+Package: cutefish-filemanager
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 3344
+Depends: udisks2, eject, fuse3, cutefish-toolkit (>= 1.0), cutefish-framework (>= 1.0), libarchive13t64 (>= 3.4.0), libbz2-1.0, libc6 (>= 2.38), libfuse3-4 (>= 3.17.2), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), liblzfse1 (>= 1.0), liblzma5 (>= 5.1.1alpha+20120614), libmtp9t64 (>= 1.1.16), libsmbclient0 (>= 2:4.12.0+dfsg), libssh-4 (>= 0.11.1), libstdc++6 (>= 14), libudev1 (>= 183), libzip5 (>= 1.6.0), zlib1g (>= 1:1.1.4)
+Homepage: https://github.com/cutefishos/filemanager
+Priority: optional
+Section: devel
+Filename: pool/main/c/cutefish-filemanager/cutefish-filemanager_1.0-1_amd64.deb
+Size: 985338
+SHA256: 2cfe683ee0500fc042b7656b1e9720d231332b54fcc07cba2357ba450e69f42f
+SHA1: d0edbfd10dbfcd69b1df37c5afb8862711b650ff
+MD5sum: ca62273730c6ec6e411565d6372d8b26
+Description: CutefishOS File Manager
+
+Package: cutefish-framework
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 7870
+Depends: cutefish-toolkit (>= 1.0), bluez, gnome-keyring, libpam-gnome-keyring, network-manager, pipewire, pipewire-pulse, upower, wireplumber, libabsl20260107 (>= 20260107.0-0~), libc6 (>= 2.43), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.9.1), libgcc-s1 (>= 3.4), libharfbuzz-subset0 (>= 6.0.0), libharfbuzz0b (>= 0.6.0), libhwy1t64 (>= 1.0.0), libicu78 (>= 78.1-1~), libjpeg8 (>= 8c), liblcms2-2 (>= 2.2+git20110628), libopenjp2-7 (>= 2.2.0), libpipewire-0.3-0t64 (>= 0.3.65), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 14), zlib1g (>= 1:1.1.4)
+Breaks: libcutefish
+Replaces: libcutefish
+Homepage: https://github.com/cutefishos/cutefish-framework
+Priority: optional
+Section: devel
+Filename: pool/main/c/cutefish-framework/cutefish-framework_1.0-1_amd64.deb
+Size: 2912234
+SHA256: 7b1a55cece61122724faf84b37f01a6064521be1893157cf794b3b472c9af823
+SHA1: 84bb32dfa3a2f4fe966c9c9ed6e35cf5efcf5758
+MD5sum: bb891b15294fb2e07de9ff5bb60b895b
+Description: CutefishOS Framework
+
+Package: cutefish-ghostty-vt-dev
+Source: cutefish-ghostty-vt
+Version: 1.0.1-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 22727
+Multi-Arch: same
+Homepage: https://github.com/ghostty-org/ghostty
+Priority: optional
+Section: libdevel
+Filename: pool/main/c/cutefish-ghostty-vt/cutefish-ghostty-vt-dev_1.0.1-1_amd64.deb
+Size: 3909564
+SHA256: bcbf940c3608a48aee5fbf6c41e1f91c685c52f9e367196079153a8ca2ed95e0
+SHA1: 1ca45c6ad6f70922111df1a6dfdf781e71c8ac37
+MD5sum: 7685772235324a16e8af728777459b0d
+Description: libghostty-vt as a static library for building cutefish-terminal
+ libghostty-vt parses terminal output and keeps a terminal's state: its
+ screens, scrollback, modes and colours, with render state, selection,
+ search and the encoding of keys, the mouse and pastes.
+ .
+ This package holds it only for building Cutefish: a static library and
+ headers in directories of their own and the pkg-config module
+ cutefish-ghostty-vt, none of which a distribution's libghostty-vt uses, so
+ both can be installed together. Nothing of it is needed at run time.
+
+Package: cutefish-icon-theme
+Version: 1.0-1
+Architecture: all
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 4722
+Homepage: https://github.com/cutefishos/icons
+Priority: optional
+Section: x11
+Filename: pool/main/c/cutefish-icon-theme/cutefish-icon-theme_1.0-1_all.deb
+Size: 345108
+SHA256: aa11d4b1f7abc8a86fbf5557107ecef926d46d7f2ad0469ab652da18f401da79
+SHA1: a513a3bcb66ac5d7fb068c3644532ca5ec4d466e
+MD5sum: 5b3e75d3be28a7d1cd2015d844d2c39c
+Description: CutefishOS icon theme
+ CutefishOS icon theme based on Colloid-icon-theme.
+
+Package: cutefish-plymouth-theme
+Version: 1.0-1
+Architecture: all
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 61
+Depends: plymouth, plymouth-label
+Homepage: https://github.com/cutefishos/plymouth-theme
+Priority: optional
+Section: misc
+Filename: pool/main/c/cutefish-plymouth-theme/cutefish-plymouth-theme_1.0-1_all.deb
+Size: 12980
+SHA256: bf076fafadbbbb57905bd96365529d2b340b9ca57efb1880e96f04e93b3efec9
+SHA1: f8edbe91d3a8348259432404ab2083e3ee9427cb
+MD5sum: 7fb89e2cbc0a3be5623e72214d9f2670
+Description: Cutefish boot splash and boot menu themes
+ The Plymouth boot splash of Cutefish: the logo on a dark background with a
+ password prompt, and a plain text theme for consoles without graphics. Also
+ the GRUB theme, which shows the boot menu entries on the same background.
+
+Package: cutefish-preview
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 825
+Depends: cutefish-toolkit (>= 1.0), cutefish-framework (>= 1.0), libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 14)
+Homepage: https://github.com/cutefishos/preview
+Priority: optional
+Section: graphics
+Filename: pool/main/c/cutefish-preview/cutefish-preview_1.0-1_amd64.deb
+Size: 237046
+SHA256: e152d1cbca9fb99b3d72557cd57a5e5b9e827b622e25a2711da725b2884f5660
+SHA1: de6d98ca31e71d1f435ea93b65cbae1a4feed33a
+MD5sum: ba1292eeae0b1ff13605f4e3f3e79957
+Description: CutefishOS Preview
+
+Package: cutefish-qt-plugins
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 466
+Depends: libc6 (>= 2.29), libcairo2 (>= 1.6.0), libgcc-s1 (>= 3.3.1), libglib2.0-0t64 (>= 2.12.0), libheif1 (>= 1.4.0), libjxl0.11 (>= 0.7.0), libqt6core6t64 (>= 6.10.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.2.0), libqt6quick6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), librsvg2-2 (>= 2.52.5), libstdc++6 (>= 5), libwayland-client0 (>= 1.20.0), qt6-base-private-abi (= 6.10.2), qt6-declarative-private-abi (= 6.10.2)
+Homepage: https://github.com/cutefishos/qt-plugins
+Priority: optional
+Section: devel
+Filename: pool/main/c/cutefish-qt-plugins/cutefish-qt-plugins_1.0-1_amd64.deb
+Size: 125688
+SHA256: f06fd7f23344703865595f936ec6df2115274f627fddca8a91957f63454cf399
+SHA1: 337d08a7740327175631b04a95be1349b9298ec0
+MD5sum: 85233fb70ba62071100f2204f228923d
+Description: CutefishOS Qt Plugins
+
+Package: cutefish-release
+Source: cutefish-desktop
+Version: 1.0
+Architecture: all
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 13
+Depends: base-files
+Homepage: https://github.com/cutefishos/packaging
+Priority: optional
+Section: admin
+Filename: pool/main/c/cutefish-desktop/cutefish-release_1.0_all.deb
+Size: 2496
+SHA256: 6bd0ac9fc6bb4a22d307b32993fe396daf1746a0d795530f24becd9514ced6db
+SHA1: 7779598cef7ea1f600e3fa5e43639b8b5771dbb1
+MD5sum: 8db494910961892ec3fdbc07b666ecfb
+Description: Cutefish release information
+ This package names the system Cutefish in /usr/lib/os-release, which
+ /etc/os-release points to, in place of the Debian file, which it moves
+ aside. The system stays compatible with Debian: it keeps Debian's
+ codename and declares itself Debian-like.
+
+Package: cutefish-settings
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 3697
+Depends: power-profiles-daemon, cutefish-toolkit (>= 1.0), cutefish-framework (>= 1.0), cutefish-wallpapers, libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libexpat1 (>= 2.0.1), libfontconfig1 (>= 2.12.6), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), libstdc++6 (>= 14), libxcursor1 (>> 1.1.2), libxkbcommon0 (>= 0.8.0)
+Homepage: https://github.com/cutefishos/settings
+Priority: optional
+Section: devel
+Filename: pool/main/c/cutefish-settings/cutefish-settings_1.0-1_amd64.deb
+Size: 924154
+SHA256: b397fee5eb6688132fb7af6f0b954c7ff7db67a9e695e1e1100717a2dc63b51e
+SHA1: df0b31c0e2e00164daa799e880b281f4c2e41523
+MD5sum: 9e0001a849f6da0d5118e6eba68ef97f
+Description: Cutefish Settings
+
+Package: cutefish-system-monitor
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 780
+Depends: cutefish-toolkit (>= 1.0), libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), libstdc++6 (>= 14)
+Homepage: https://github.com/cutefishos/system-monitor
+Priority: optional
+Section: utils
+Filename: pool/main/c/cutefish-system-monitor/cutefish-system-monitor_1.0-1_amd64.deb
+Size: 227794
+SHA256: 1410fd758442afa25607b0e94fefc883d1928bb0ecd4e7ab28defdd44cc1f320
+SHA1: f1c485a118975c6c71a4da420eafc8ecbaf6936a
+MD5sum: 29b5fb4fffa30b36824108a697e71de5
+Description: CutefishOS System Monitor
+
+Package: cutefish-terminal
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 3280
+Depends: cutefish-toolkit (>= 1.0), libc6 (>= 2.36), libgcc-s1 (>= 3.3.1), libpcre2-8-0 (>= 10.22), libstdc++6 (>= 14), libxkbcommon0 (>= 0.8.0)
+Provides: x-terminal-emulator
+Homepage: https://github.com/cutefishos/terminal
+Priority: optional
+Section: devel
+Filename: pool/main/c/cutefish-terminal/cutefish-terminal_1.0-1_amd64.deb
+Size: 1122254
+SHA256: 6af383f18e564e8287a349b9e5e4a7235fb8c3d9831b5ee44567cb0541dee79c
+SHA1: 3571447fe432f0566f407e8c6cd22045b1e33526
+MD5sum: c62894c7ad63effc8a6e16810ddb9ec1
+Description: CutefishOS Terminal
+
+Package: cutefish-text-editor
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 1068
+Depends: cutefish-toolkit (>= 1.0), libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libicu78 (>= 78.1-1~), libpcre2-8-0 (>= 10.22), libstdc++6 (>= 14)
+Homepage: https://github.com/cutefishos/text-editor
+Priority: optional
+Section: editors
+Filename: pool/main/c/cutefish-text-editor/cutefish-text-editor_1.0-1_amd64.deb
+Size: 323278
+SHA256: 2fa8082c9e35f03125b35177c62ac03145358ea027d03a46c0259d222329c6d1
+SHA1: 7c457accc67ce9fe8e23bb1e802e2f8a3cc9ec32
+MD5sum: 5d04fbadbbb05838ccb9789aa5cbbd2e
+Description: CutefishOS Text Editor
+
+Package: cutefish-toolkit
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 10470
+Depends: libc6 (>= 2.43), libegl1, libexpat1 (>= 2.1~beta3), libfontconfig1 (>= 2.13.0), libfreetype6 (>= 2.11.1), libgcc-s1 (>= 4.3), libgles2, libharfbuzz0b (>= 2.1.1), libheif1 (>= 1.8.0), libicu78 (>= 78.1-1~), libjpeg8 (>= 8c), libpng16-16t64 (>= 1.6.46), libstdc++6 (>= 14), libsystemd0 (>= 243), libtiff6 (>= 4.0.3), libwayland-client0 (>= 1.23), libwayland-egl1 (>= 1.23), libwebp7 (>= 1.5.0), libwebpdemux2 (>= 1.5.0), libxkbcommon0 (>= 0.8.0), zlib1g (>= 1:1.1.4)
+Recommends: libjxl0.11
+Homepage: https://github.com/cutefishos/cutefish-toolkit
+Priority: optional
+Section: libs
+Filename: pool/main/c/cutefish-toolkit/cutefish-toolkit_1.0-1_amd64.deb
+Size: 3643368
+SHA256: aafec166560b83534b262329d5d3925e3b96e3fc32d44c69499880d84cfa5499
+SHA1: 18821eea487728d4b5e978d7621b91e4d0352249
+MD5sum: a1c2d4cd58211d0d75f9ac4515e41b83
+Description: Cutefish UI toolkit
+ The toolkit every Cutefish application is built with: a Wayland client for
+ cutefish-compositor that draws with Skia on GLES, with retained views, text
+ layout, controls and frame-paced animation.
+
+Package: cutefish-video-player
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 1227
+Depends: cutefish-toolkit (>= 1.0), libmpv2, libc6 (>= 2.38), libgcc-s1 (>= 4.3), libicu78 (>= 78.1-1~), libstdc++6 (>= 14)
+Homepage: https://github.com/cutefishos/video-player
+Priority: optional
+Section: video
+Filename: pool/main/c/cutefish-video-player/cutefish-video-player_1.0-1_amd64.deb
+Size: 369348
+SHA256: 3c0eb7fa85f32c1eda54c9d3daae14a02e5cdaa2834287e96dcc7d7538e01c23
+SHA1: 6eaf81e84c6bdfc247295eeda22d53b4ff9614a1
+MD5sum: 0879d16875d181a750d6789ec04245e7
+Description: CutefishOS Video Player
+
+Package: cutefish-wallpapers
+Version: 1.0-1
+Architecture: all
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 8412
+Homepage: https://github.com/cutefishos/wallpapers
+Priority: optional
+Section: devel
+Filename: pool/main/c/cutefish-wallpapers/cutefish-wallpapers_1.0-1_all.deb
+Size: 8359066
+SHA256: 64ef55ac286f09cf026d9215855779bce10e3690fbc7e14c57aeb73a73dd714a
+SHA1: 0612187ea4613538314511230e14b8a90c60ae28
+MD5sum: d140163fecfbabf77393527d85205b50
+Description: CutefishOS Wallpapers
+
+Package: xdg-desktop-portal-cutefish
+Version: 1.0-1
+Architecture: amd64
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 503
+Depends: xdg-desktop-portal, cutefish-toolkit (>= 1.0), libc6 (>= 2.34), libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 4.3), libpipewire-0.3-0t64 (>= 1.3.81), libstdc++6 (>= 14), libsystemd0 (>= 221), libwayland-client0 (>= 1.20.0)
+Recommends: cutefish-compositor
+Homepage: https://github.com/cutefishos/xdg-desktop-portal-cutefish
+Priority: optional
+Section: x11
+Filename: pool/main/x/xdg-desktop-portal-cutefish/xdg-desktop-portal-cutefish_1.0-1_amd64.deb
+Size: 180950
+SHA256: 16ac2c2cc2e8ac46527c9897d8b401acf93d40692727c4a22e3fe03e142abc49
+SHA1: 18e23d6334b3286e7505f1e3d9ea0aa1a3d7a320
+MD5sum: 8bb138638250951b5d14a712ffe2f30a
+Description: xdg-desktop-portal backend for Cutefish
+ File chooser, screenshot, screen cast and the other desktop portals of the
+ Cutefish desktop, for sandboxed and other applications.
+

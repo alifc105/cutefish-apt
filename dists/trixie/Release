@@ -1,0 +1,19 @@
+Origin: CutefishOS-Ubuntu
+Label: CutefishOS Ubuntu Repository
+Codename: trixie
+Date: Sat, 12 Dec 2026 00:02:58 UTC
+Architectures: amd64
+Components: main
+Description: Unofficial Cutefish Desktop packages compiled for Ubuntu (trixie)
+MD5Sum:
+ 7a9b27c1f192f5c0b2971b69ed31e345 21277 main/binary-amd64/Packages
+ 69982003111dbd1ef49b79f0d8513f83 6501 main/binary-amd64/Packages.gz
+ 07de5f4e27af67d68962ba9040cc2082 177 main/binary-amd64/Release
+SHA1:
+ 82c44038344592976e0ac33dc243742667daed80 21277 main/binary-amd64/Packages
+ 77aab5ca0f2bca4d623d241a8c0bbfbdbb124e28 6501 main/binary-amd64/Packages.gz
+ 2d3e7f406dc68ad32b02b61b7aff93fd5b54eebe 177 main/binary-amd64/Release
+SHA256:
+ 923c330e480359b1f80887b1c3ff23a9ac2db8afb1f1b450ff0b7d309c762136 21277 main/binary-amd64/Packages
+ 72169b0b9842b717e66115aa6ca085fa2f068b36a38c2656a5f449426f92fd36 6501 main/binary-amd64/Packages.gz
+ 4db2707f798ff8b0e3c2f154903e0bfe41a6f050d1e91cc8201df047ba37e11b 177 main/binary-amd64/Release

@@ -1,0 +1,5 @@
+Component: main
+Origin: CutefishOS-Ubuntu
+Label: CutefishOS Ubuntu Repository
+Architecture: amd64
+Description: Unofficial Cutefish Desktop packages compiled for Ubuntu (trixie)
